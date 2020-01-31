@@ -1,1 +1,1 @@
-s
+* linkurinn að myndbandinu [Leikur eitt](https://youtu.be/wMT1DGKmx7g)
